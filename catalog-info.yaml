@@ -5,6 +5,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: go-release-demo-goreleaser-svu
+  namespace: bonial-oss
   description: >
     Combo 2 reference implementation of immutable Go releases using
     GoReleaser + svu + git-cliff. Demonstrates atomic three-job release
@@ -30,4 +31,4 @@ metadata:
 spec:
   type: tool
   lifecycle: experimental
-  owner: platform-engineering
+  owner: group:default/platform-engineering
